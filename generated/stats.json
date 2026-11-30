@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T06:57:26Z",
+  "generated_at": "2026-11-30T07:45:01Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2493,
-    "current_streak": 0,
+    "total": 2441,
+    "current_streak": 1,
     "current_streak_range": [
-      null,
-      null
+      "2026-11-30",
+      "2026-11-30"
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -1949,28 +1949,33 @@
         "date": "2026-11-29",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 26,
+        "level": 4
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 43.53,
+      "prop": 43.47,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 26.48,
+      "prop": 26.46,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 11.91,
+      "prop": 11.89,
       "color": "#355570"
     },
     {
       "name": "Python",
-      "prop": 3.99,
+      "prop": 3.98,
       "color": "#3572A5"
     },
     {
@@ -1980,12 +1985,12 @@
     },
     {
       "name": "CSS",
-      "prop": 2.25,
+      "prop": 2.24,
       "color": "#663399"
     },
     {
       "name": "HTML",
-      "prop": 2.09,
+      "prop": 2.08,
       "color": "#e34c26"
     },
     {
@@ -2005,13 +2010,18 @@
     },
     {
       "name": "Makefile",
-      "prop": 0.51,
+      "prop": 0.54,
       "color": "#427819"
     },
     {
       "name": "Svelte",
       "prop": 0.42,
       "color": "#ff3e00"
+    },
+    {
+      "name": "Shell",
+      "prop": 0.38,
+      "color": "#89e051"
     },
     {
       "name": "SCSS",
@@ -2022,11 +2032,6 @@
       "name": "Less",
       "prop": 0.3,
       "color": "#1d365d"
-    },
-    {
-      "name": "Shell",
-      "prop": 0.29,
-      "color": "#89e051"
     },
     {
       "name": "C",
