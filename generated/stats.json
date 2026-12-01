@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T07:45:01Z",
+  "generated_at": "2026-12-01T15:38:24Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2441,
-    "current_streak": 1,
+    "total": 2456,
+    "current_streak": 2,
     "current_streak_range": [
       "2026-11-30",
-      "2026-11-30"
+      "2026-12-01"
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -16,16 +16,11 @@
     ],
     "best_day": {
       "date": "2026-01-15",
-      "count": 199
+      "count": 200
     }
   },
   "weeks": [
     [
-      {
-        "date": "2025-11-30",
-        "count": 4,
-        "level": 2
-      },
       {
         "date": "2025-12-01",
         "count": 5,
@@ -265,7 +260,7 @@
       },
       {
         "date": "2026-01-15",
-        "count": 199,
+        "count": 200,
         "level": 4
       },
       {
@@ -1952,25 +1947,30 @@
       },
       {
         "date": "2026-11-30",
-        "count": 26,
+        "count": 40,
         "level": 4
+      },
+      {
+        "date": "2026-12-01",
+        "count": 4,
+        "level": 2
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 43.47,
+      "prop": 43.43,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 26.46,
+      "prop": 26.5,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 11.89,
+      "prop": 11.88,
       "color": "#355570"
     },
     {
@@ -1995,7 +1995,7 @@
     },
     {
       "name": "MDX",
-      "prop": 1.86,
+      "prop": 1.85,
       "color": "#fcb32c"
     },
     {
@@ -2010,7 +2010,7 @@
     },
     {
       "name": "Makefile",
-      "prop": 0.54,
+      "prop": 0.55,
       "color": "#427819"
     },
     {
@@ -2020,7 +2020,7 @@
     },
     {
       "name": "Shell",
-      "prop": 0.38,
+      "prop": 0.39,
       "color": "#89e051"
     },
     {
