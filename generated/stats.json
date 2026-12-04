@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T21:12:32Z",
+  "generated_at": "2026-12-04T00:48:22Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2454,
-    "current_streak": 2,
+    "total": 2443,
+    "current_streak": 0,
     "current_streak_range": [
-      "2026-11-30",
-      "2026-12-01"
+      null,
+      null
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -16,21 +16,11 @@
     ],
     "best_day": {
       "date": "2026-01-15",
-      "count": 203
+      "count": 204
     }
   },
   "weeks": [
     [
-      {
-        "date": "2025-12-02",
-        "count": 4,
-        "level": 2
-      },
-      {
-        "date": "2025-12-03",
-        "count": 8,
-        "level": 3
-      },
       {
         "date": "2025-12-04",
         "count": 4,
@@ -255,7 +245,7 @@
       },
       {
         "date": "2026-01-15",
-        "count": 203,
+        "count": 204,
         "level": 4
       },
       {
@@ -1952,6 +1942,16 @@
       },
       {
         "date": "2026-12-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-04",
         "count": 0,
         "level": 0
       }
