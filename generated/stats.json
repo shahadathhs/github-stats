@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T07:39:35Z",
+  "generated_at": "2026-12-08T10:40:56Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2427,
+    "total": 2421,
     "current_streak": 1,
     "current_streak_range": [
       "2026-12-07",
@@ -21,11 +21,6 @@
   },
   "weeks": [
     [
-      {
-        "date": "2025-12-07",
-        "count": 6,
-        "level": 2
-      },
       {
         "date": "2025-12-08",
         "count": 1,
@@ -1954,6 +1949,11 @@
         "date": "2026-12-07",
         "count": 4,
         "level": 2
+      },
+      {
+        "date": "2026-12-08",
+        "count": 0,
+        "level": 0
       }
     ]
   ],
