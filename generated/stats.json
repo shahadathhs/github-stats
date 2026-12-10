@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T10:54:23Z",
+  "generated_at": "2026-12-10T14:06:15Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2420,
-    "current_streak": 0,
+    "total": 2424,
+    "current_streak": 1,
     "current_streak_range": [
-      null,
-      null
+      "2026-12-10",
+      "2026-12-10"
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -21,11 +21,6 @@
   },
   "weeks": [
     [
-      {
-        "date": "2025-12-09",
-        "count": 1,
-        "level": 1
-      },
       {
         "date": "2025-12-10",
         "count": 4,
@@ -1954,23 +1949,28 @@
         "date": "2026-12-09",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-10",
+        "count": 5,
+        "level": 2
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 43.61,
+      "prop": 43.7,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 26.4,
+      "prop": 26.35,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 11.83,
+      "prop": 11.81,
       "color": "#355570"
     },
     {
@@ -1985,7 +1985,7 @@
     },
     {
       "name": "CSS",
-      "prop": 2.28,
+      "prop": 2.27,
       "color": "#663399"
     },
     {
@@ -1995,7 +1995,7 @@
     },
     {
       "name": "MDX",
-      "prop": 1.85,
+      "prop": 1.84,
       "color": "#fcb32c"
     },
     {
@@ -2004,14 +2004,14 @@
       "color": "#00ADD8"
     },
     {
+      "name": "Makefile",
+      "prop": 0.57,
+      "color": "#427819"
+    },
+    {
       "name": "Java",
       "prop": 0.56,
       "color": "#b07219"
-    },
-    {
-      "name": "Makefile",
-      "prop": 0.55,
-      "color": "#427819"
     },
     {
       "name": "Svelte",
@@ -2045,7 +2045,7 @@
     },
     {
       "name": "Dockerfile",
-      "prop": 0.16,
+      "prop": 0.17,
       "color": "#384d54"
     },
     {
