@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T04:48:44Z",
+  "generated_at": "2026-12-20T04:38:08Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2410,
-    "current_streak": 0,
+    "total": 2582,
+    "current_streak": 4,
     "current_streak_range": [
-      null,
-      null
+      "2026-12-17",
+      "2026-12-20"
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -20,18 +20,6 @@
     }
   },
   "weeks": [
-    [
-      {
-        "date": "2025-12-19",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-20",
-        "count": 1,
-        "level": 1
-      }
-    ],
     [
       {
         "date": "2025-12-21",
@@ -1905,7 +1893,7 @@
       },
       {
         "date": "2026-12-10",
-        "count": 21,
+        "count": 28,
         "level": 4
       },
       {
@@ -1915,8 +1903,8 @@
       },
       {
         "date": "2026-12-12",
-        "count": 0,
-        "level": 0
+        "count": 29,
+        "level": 4
       }
     ],
     [
@@ -1927,13 +1915,13 @@
       },
       {
         "date": "2026-12-14",
-        "count": 0,
-        "level": 0
+        "count": 12,
+        "level": 4
       },
       {
         "date": "2026-12-15",
-        "count": 0,
-        "level": 0
+        "count": 10,
+        "level": 4
       },
       {
         "date": "2026-12-16",
@@ -1942,111 +1930,118 @@
       },
       {
         "date": "2026-12-17",
-        "count": 0,
-        "level": 0
+        "count": 19,
+        "level": 4
       },
       {
         "date": "2026-12-18",
-        "count": 0,
-        "level": 0
+        "count": 4,
+        "level": 2
       },
       {
         "date": "2026-12-19",
-        "count": 0,
-        "level": 0
+        "count": 69,
+        "level": 4
+      }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "count": 23,
+        "level": 4
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 47.67,
+      "prop": 45.55,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 24.49,
+      "prop": 22.55,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 10.96,
+      "prop": 16.16,
       "color": "#355570"
     },
     {
       "name": "Python",
-      "prop": 3.67,
+      "prop": 3.39,
       "color": "#3572A5"
     },
     {
       "name": "Rust",
-      "prop": 2.9,
+      "prop": 2.66,
       "color": "#dea584"
     },
     {
       "name": "CSS",
-      "prop": 2.12,
+      "prop": 1.97,
       "color": "#663399"
     },
     {
       "name": "HTML",
-      "prop": 1.93,
+      "prop": 1.77,
       "color": "#e34c26"
     },
     {
       "name": "MDX",
-      "prop": 1.71,
+      "prop": 1.57,
       "color": "#fcb32c"
     },
     {
       "name": "Go",
-      "prop": 1.53,
+      "prop": 1.4,
       "color": "#00ADD8"
     },
     {
       "name": "Makefile",
-      "prop": 0.53,
+      "prop": 0.52,
       "color": "#427819"
     },
     {
+      "name": "Shell",
+      "prop": 0.5,
+      "color": "#89e051"
+    },
+    {
       "name": "Java",
-      "prop": 0.52,
+      "prop": 0.47,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
-      "prop": 0.39,
+      "prop": 0.36,
       "color": "#ff3e00"
     },
     {
-      "name": "Shell",
-      "prop": 0.36,
-      "color": "#89e051"
-    },
-    {
       "name": "SCSS",
-      "prop": 0.29,
+      "prop": 0.27,
       "color": "#c6538c"
     },
     {
       "name": "Less",
-      "prop": 0.28,
+      "prop": 0.25,
       "color": "#1d365d"
     },
     {
       "name": "C",
-      "prop": 0.17,
+      "prop": 0.15,
       "color": "#555555"
     },
     {
-      "name": "C++",
-      "prop": 0.16,
-      "color": "#f34b7d"
+      "name": "Dockerfile",
+      "prop": 0.15,
+      "color": "#384d54"
     },
     {
-      "name": "Dockerfile",
-      "prop": 0.16,
-      "color": "#384d54"
+      "name": "C++",
+      "prop": 0.15,
+      "color": "#f34b7d"
     },
     {
       "name": "Handlebars",
@@ -2055,7 +2050,7 @@
     },
     {
       "name": "PLpgSQL",
-      "prop": 0.06,
+      "prop": 0.05,
       "color": "#336790"
     },
     {
