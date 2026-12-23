@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T06:23:04Z",
+  "generated_at": "2026-12-23T05:42:21Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2718,
+    "total": 2740,
     "current_streak": 6,
     "current_streak_range": [
       "2026-12-17",
@@ -21,11 +21,6 @@
   },
   "weeks": [
     [
-      {
-        "date": "2025-12-22",
-        "count": 1,
-        "level": 1
-      },
       {
         "date": "2025-12-23",
         "count": 1,
@@ -1947,60 +1942,65 @@
       },
       {
         "date": "2026-12-21",
-        "count": 94,
+        "count": 97,
         "level": 4
       },
       {
         "date": "2026-12-22",
-        "count": 1,
-        "level": 1
+        "count": 21,
+        "level": 4
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0,
+        "level": 0
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 45.5,
+      "prop": 45.82,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 22.51,
+      "prop": 21.82,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 16.25,
+      "prop": 17.05,
       "color": "#355570"
     },
     {
       "name": "Python",
-      "prop": 3.38,
+      "prop": 3.33,
       "color": "#3572A5"
     },
     {
       "name": "Rust",
-      "prop": 2.65,
+      "prop": 2.57,
       "color": "#dea584"
     },
     {
       "name": "CSS",
-      "prop": 1.97,
+      "prop": 1.91,
       "color": "#663399"
     },
     {
       "name": "HTML",
-      "prop": 1.76,
+      "prop": 1.71,
       "color": "#e34c26"
     },
     {
       "name": "MDX",
-      "prop": 1.56,
+      "prop": 1.52,
       "color": "#fcb32c"
     },
     {
       "name": "Go",
-      "prop": 1.4,
+      "prop": 1.36,
       "color": "#00ADD8"
     },
     {
@@ -2010,27 +2010,27 @@
     },
     {
       "name": "Makefile",
-      "prop": 0.52,
+      "prop": 0.51,
       "color": "#427819"
     },
     {
       "name": "Java",
-      "prop": 0.47,
+      "prop": 0.46,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
-      "prop": 0.36,
+      "prop": 0.35,
       "color": "#ff3e00"
     },
     {
       "name": "SCSS",
-      "prop": 0.27,
+      "prop": 0.26,
       "color": "#c6538c"
     },
     {
       "name": "Less",
-      "prop": 0.25,
+      "prop": 0.24,
       "color": "#1d365d"
     },
     {
@@ -2045,12 +2045,12 @@
     },
     {
       "name": "C++",
-      "prop": 0.15,
+      "prop": 0.14,
       "color": "#f34b7d"
     },
     {
       "name": "Handlebars",
-      "prop": 0.07,
+      "prop": 0.06,
       "color": "#f7931e"
     },
     {

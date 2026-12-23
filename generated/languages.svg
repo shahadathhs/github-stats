@@ -18,20 +18,20 @@
 </style>
 <rect id="card" x="0" y="0" width="100%" height="100%"/>
 <text x="16" y="26" class="title">Languages</text>
-<path d="M86.00,38.00 A66,66 0 0 1 104.41,167.38 L97.71,144.33 A42,42 0 0 0 86.00,62.00 Z" fill="#3178c6"/>
-<path d="M104.41,167.38 A66,66 0 0 1 26.26,132.06 L47.99,121.86 A42,42 0 0 0 97.71,144.33 Z" fill="#f1e05a"/>
-<path d="M26.26,132.06 A66,66 0 0 1 30.87,67.71 L50.92,80.91 A42,42 0 0 0 47.99,121.86 Z" fill="#355570"/>
-<path d="M30.87,67.71 A66,66 0 0 1 39.76,56.90 L56.58,74.03 A42,42 0 0 0 50.92,80.91 Z" fill="#3572A5"/>
-<path d="M39.76,56.90 A66,66 0 0 1 48.22,49.88 L61.96,69.56 A42,42 0 0 0 56.58,74.03 Z" fill="#dea584"/>
-<path d="M48.22,49.88 A66,66 0 0 1 55.20,45.63 L66.40,66.86 A42,42 0 0 0 61.96,69.56 Z" fill="#663399"/>
-<path d="M55.20,45.63 A66,66 0 0 1 86.00,38.00 L86.00,62.00 A42,42 0 0 0 66.40,66.86 Z" fill="#6e7681"/>
+<path d="M86.00,38.00 A66,66 0 0 1 103.15,167.73 L96.91,144.56 A42,42 0 0 0 86.00,62.00 Z" fill="#3178c6"/>
+<path d="M103.15,167.73 A66,66 0 0 1 26.94,133.46 L48.42,122.75 A42,42 0 0 0 96.91,144.56 Z" fill="#f1e05a"/>
+<path d="M26.94,133.46 A66,66 0 0 1 31.85,66.27 L51.54,79.99 A42,42 0 0 0 48.42,122.75 Z" fill="#355570"/>
+<path d="M31.85,66.27 A66,66 0 0 1 40.87,55.84 L57.28,73.36 A42,42 0 0 0 51.54,79.99 Z" fill="#3572A5"/>
+<path d="M40.87,55.84 A66,66 0 0 1 49.20,49.21 L62.58,69.13 A42,42 0 0 0 57.28,73.36 Z" fill="#dea584"/>
+<path d="M49.20,49.21 A66,66 0 0 1 56.02,45.20 L66.92,66.58 A42,42 0 0 0 62.58,69.13 Z" fill="#663399"/>
+<path d="M56.02,45.20 A66,66 0 0 1 86.00,38.00 L86.00,62.00 A42,42 0 0 0 66.92,66.58 Z" fill="#6e7681"/>
 <text x="86" y="101" text-anchor="middle" class="center-num">25</text>
 <text x="86" y="117" text-anchor="middle" class="center-lbl">languages</text>
-<rect x="186" y="35" width="10" height="10" rx="2" fill="#3178c6"/><text x="202" y="44" class="lang-name">TypeScript</text><text x="448" y="44" class="lang-pct" text-anchor="end">45.5%</text>
-<rect x="186" y="57" width="10" height="10" rx="2" fill="#f1e05a"/><text x="202" y="66" class="lang-name">JavaScript</text><text x="448" y="66" class="lang-pct" text-anchor="end">22.5%</text>
-<rect x="186" y="79" width="10" height="10" rx="2" fill="#355570"/><text x="202" y="88" class="lang-name">GDScript</text><text x="448" y="88" class="lang-pct" text-anchor="end">16.3%</text>
-<rect x="186" y="101" width="10" height="10" rx="2" fill="#3572A5"/><text x="202" y="110" class="lang-name">Python</text><text x="448" y="110" class="lang-pct" text-anchor="end">3.4%</text>
-<rect x="186" y="123" width="10" height="10" rx="2" fill="#dea584"/><text x="202" y="132" class="lang-name">Rust</text><text x="448" y="132" class="lang-pct" text-anchor="end">2.7%</text>
-<rect x="186" y="145" width="10" height="10" rx="2" fill="#663399"/><text x="202" y="154" class="lang-name">CSS</text><text x="448" y="154" class="lang-pct" text-anchor="end">2.0%</text>
-<rect x="186" y="167" width="10" height="10" rx="2" fill="#6e7681"/><text x="202" y="176" class="lang-name">Other</text><text x="448" y="176" class="lang-pct" text-anchor="end">7.7%</text>
+<rect x="186" y="35" width="10" height="10" rx="2" fill="#3178c6"/><text x="202" y="44" class="lang-name">TypeScript</text><text x="448" y="44" class="lang-pct" text-anchor="end">45.8%</text>
+<rect x="186" y="57" width="10" height="10" rx="2" fill="#f1e05a"/><text x="202" y="66" class="lang-name">JavaScript</text><text x="448" y="66" class="lang-pct" text-anchor="end">21.8%</text>
+<rect x="186" y="79" width="10" height="10" rx="2" fill="#355570"/><text x="202" y="88" class="lang-name">GDScript</text><text x="448" y="88" class="lang-pct" text-anchor="end">17.0%</text>
+<rect x="186" y="101" width="10" height="10" rx="2" fill="#3572A5"/><text x="202" y="110" class="lang-name">Python</text><text x="448" y="110" class="lang-pct" text-anchor="end">3.3%</text>
+<rect x="186" y="123" width="10" height="10" rx="2" fill="#dea584"/><text x="202" y="132" class="lang-name">Rust</text><text x="448" y="132" class="lang-pct" text-anchor="end">2.6%</text>
+<rect x="186" y="145" width="10" height="10" rx="2" fill="#663399"/><text x="202" y="154" class="lang-name">CSS</text><text x="448" y="154" class="lang-pct" text-anchor="end">1.9%</text>
+<rect x="186" y="167" width="10" height="10" rx="2" fill="#6e7681"/><text x="202" y="176" class="lang-name">Other</text><text x="448" y="176" class="lang-pct" text-anchor="end">7.5%</text>
 </svg>
