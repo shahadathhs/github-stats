@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T05:45:28Z",
+  "generated_at": "2026-12-25T05:35:31Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2761,
-    "current_streak": 8,
+    "total": 2770,
+    "current_streak": 9,
     "current_streak_range": [
       "2026-12-17",
-      "2026-12-24"
+      "2026-12-25"
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -21,11 +21,6 @@
   },
   "weeks": [
     [
-      {
-        "date": "2025-12-24",
-        "count": 1,
-        "level": 1
-      },
       {
         "date": "2025-12-25",
         "count": 14,
@@ -1952,80 +1947,85 @@
       },
       {
         "date": "2026-12-24",
-        "count": 13,
+        "count": 20,
         "level": 4
+      },
+      {
+        "date": "2026-12-25",
+        "count": 3,
+        "level": 1
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 45.82,
+      "prop": 45.23,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 21.82,
+      "prop": 21.49,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 17.05,
+      "prop": 18.24,
       "color": "#355570"
     },
     {
       "name": "Python",
-      "prop": 3.33,
+      "prop": 3.25,
       "color": "#3572A5"
     },
     {
       "name": "Rust",
-      "prop": 2.57,
+      "prop": 2.51,
       "color": "#dea584"
     },
     {
       "name": "CSS",
-      "prop": 1.91,
+      "prop": 1.89,
       "color": "#663399"
     },
     {
       "name": "HTML",
-      "prop": 1.71,
+      "prop": 1.68,
       "color": "#e34c26"
     },
     {
       "name": "MDX",
-      "prop": 1.52,
+      "prop": 1.48,
       "color": "#fcb32c"
     },
     {
       "name": "Go",
-      "prop": 1.36,
+      "prop": 1.32,
       "color": "#00ADD8"
     },
     {
       "name": "Shell",
-      "prop": 0.53,
+      "prop": 0.55,
       "color": "#89e051"
     },
     {
       "name": "Makefile",
-      "prop": 0.51,
+      "prop": 0.5,
       "color": "#427819"
     },
     {
       "name": "Java",
-      "prop": 0.46,
+      "prop": 0.45,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
-      "prop": 0.35,
+      "prop": 0.34,
       "color": "#ff3e00"
     },
     {
       "name": "SCSS",
-      "prop": 0.26,
+      "prop": 0.25,
       "color": "#c6538c"
     },
     {
@@ -2034,14 +2034,14 @@
       "color": "#1d365d"
     },
     {
-      "name": "C",
-      "prop": 0.15,
-      "color": "#555555"
-    },
-    {
       "name": "Dockerfile",
       "prop": 0.15,
       "color": "#384d54"
+    },
+    {
+      "name": "C",
+      "prop": 0.14,
+      "color": "#555555"
     },
     {
       "name": "C++",
