@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T05:30:50Z",
+  "generated_at": "2026-12-27T05:20:24Z",
   "username": "shahadathhs",
   "name": "Shahadath Hossen Sajib",
   "summary": {
-    "total": 2756,
-    "current_streak": 9,
+    "total": 2815,
+    "current_streak": 11,
     "current_streak_range": [
       "2026-12-17",
-      "2026-12-25"
+      "2026-12-27"
     ],
     "longest_streak": 102,
     "longest_streak_range": [
@@ -20,18 +20,6 @@
     }
   },
   "weeks": [
-    [
-      {
-        "date": "2025-12-26",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-27",
-        "count": 1,
-        "level": 1
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -1947,60 +1935,67 @@
       },
       {
         "date": "2026-12-25",
-        "count": 3,
-        "level": 1
+        "count": 10,
+        "level": 4
       },
       {
         "date": "2026-12-26",
-        "count": 0,
-        "level": 0
+        "count": 52,
+        "level": 4
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "count": 1,
+        "level": 1
       }
     ]
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "prop": 45.23,
+      "prop": 45.28,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "prop": 21.49,
+      "prop": 21.3,
       "color": "#f1e05a"
     },
     {
       "name": "GDScript",
-      "prop": 18.24,
+      "prop": 18.54,
       "color": "#355570"
     },
     {
       "name": "Python",
-      "prop": 3.25,
+      "prop": 3.21,
       "color": "#3572A5"
     },
     {
       "name": "Rust",
-      "prop": 2.51,
+      "prop": 2.48,
       "color": "#dea584"
     },
     {
       "name": "CSS",
-      "prop": 1.89,
+      "prop": 1.9,
       "color": "#663399"
     },
     {
       "name": "HTML",
-      "prop": 1.68,
+      "prop": 1.66,
       "color": "#e34c26"
     },
     {
       "name": "MDX",
-      "prop": 1.48,
+      "prop": 1.46,
       "color": "#fcb32c"
     },
     {
       "name": "Go",
-      "prop": 1.32,
+      "prop": 1.31,
       "color": "#00ADD8"
     },
     {
@@ -2010,17 +2005,17 @@
     },
     {
       "name": "Makefile",
-      "prop": 0.5,
+      "prop": 0.49,
       "color": "#427819"
     },
     {
       "name": "Java",
-      "prop": 0.45,
+      "prop": 0.44,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
-      "prop": 0.34,
+      "prop": 0.33,
       "color": "#ff3e00"
     },
     {
@@ -2070,7 +2065,7 @@
     },
     {
       "name": "Jinja",
-      "prop": 0.01,
+      "prop": 0.0,
       "color": "#a52a22"
     },
     {
